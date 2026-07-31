@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dennis — AI/ML &amp; Full-Stack Developer</title>
+    <meta name="description" content="Portfolio of Dennis — B.Tech CSE student building agentic AI systems and full-stack products." />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              ink: '#0A0E14',
+              inkraise: '#10151F',
+              inkline: '#1E2531',
+              amber: '#F2B84B',
+              mint: '#5FD0C0',
+              muted: '#8A93A6',
+            },
+            fontFamily: {
+              display: ['"Space Grotesk"', 'sans-serif'],
+              body: ['Inter', 'sans-serif'],
+              mono: ['"JetBrains Mono"', 'monospace'],
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body class="bg-ink text-slate-200 font-body antialiased">
+    <!-- Skip link for keyboard users -->
+    <a href="#hero" class="skip-link">Skip to content</a>
+
+    <header class="sticky top-0 z-50 bg-ink/85 backdrop-blur border-b border-inkline">
+      <nav class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+        <a href="#hero" class="font-mono text-lg text-slate-100 tracking-tight">
+          dennis<span class="text-amber">.</span><span class="text-muted">dev</span>
+        </a>
+
+        <ul class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+          <li>
+            <a
+              href="https://github.com/AKARSH24012006"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 border border-inkline hover:border-amber/60 text-slate-200 px-4 py-2 rounded-lg transition-colors"
+            >
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1-.02-1.96-3.2.7-3.88-1.54-3.88-1.54-.52-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.8 1.18 1.83 1.18 3.09 0 4.43-2.69 5.4-5.25 5.69.41.36.78 1.08.78 2.17 0 1.57-.01 2.83-.01 3.22 0 .3.2.66.79.55A10.51 10.51 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/>
+              </svg>
+              GitHub
+            </a>
+          </li>
+        </ul>
+
+        <button id="menuBtn" class="md:hidden text-slate-200 p-2" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileMenu">
+          <svg id="iconMenu" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+          <svg id="iconClose" class="w-6 h-6 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18"/>
+          </svg>
+        </button>
+      </nav>
+
+      <div id="mobileMenu" class="hidden md:hidden border-t border-inkline bg-ink px-6 py-4 space-y-4 text-sm">
+        <a href="#about" class="block nav-link">About</a>
+        <a href="#projects" class="block nav-link">Projects</a>
+        <a href="#contact" class="block nav-link">Contact</a>
+        <a href="https://github.com/AKARSH24012006" target="_blank" rel="noopener noreferrer" class="block nav-link">GitHub ↗</a>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section id="hero" class="min-h-[92vh] flex items-center px-6 relative overflow-hidden">
+      <div class="grid-glow" aria-hidden="true"></div>
+
+      <div class="max-w-6xl mx-auto grid md:grid-cols-[1.15fr_0.85fr] gap-16 items-center relative">
+        <div class="reveal">
+          <p class="font-mono text-sm text-amber mb-5 tracking-wide">Hi, my name is</p>
+
+          <h1 class="font-display text-5xl md:text-6xl font-bold leading-[1.05] text-slate-50 mb-5">
+            Dennis
+          </h1>
+
+          <h2 class="font-display text-2xl md:text-3xl text-muted font-medium mb-8">
+            AI/ML Engineer &amp; Full-Stack Developer
+          </h2>
+
+          <p class="text-slate-300 text-lg leading-8 max-w-xl mb-8">
+            B.Tech CSE student at SRM IST (Class of 2028), building agentic AI
+            systems and production-grade full-stack products — from a
+            flight-anxiety companion app to career-guidance platforms powered
+            by multi-agent pipelines.
+          </p>
+
+          <div class="terminal mb-10">
+            <span class="text-mint">$</span>
+            <span class="text-slate-300">whoami</span>
+            <span class="terminal-output block mt-1 text-slate-400">→ full-stack builder · GenAI/agentic AI · SRM CSE '28</span>
+          </div>
+
+          <div class="flex flex-wrap gap-4">
+            <a href="#projects" class="btn-primary">
+              View Projects
+            </a>
+            <a href="#contact" class="btn-outline">
+              Get in Touch
+            </a>
+          </div>
+        </div>
+
+        <div class="flex justify-center reveal" style="transition-delay:120ms">
+          <div class="avatar-ring">
+            <div class="avatar-inner font-display text-5xl text-slate-100">DN</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="py-28 px-6 bg-inkraise border-y border-inkline">
+      <div class="max-w-5xl mx-auto">
+        <p class="eyebrow reveal">01 · About</p>
+        <h2 class="font-display text-3xl md:text-4xl font-semibold text-slate-50 mb-10 reveal">
+          Building at the intersection of AI and software engineering
+        </h2>
+
+        <div class="grid md:grid-cols-[1.3fr_1fr] gap-12">
+          <div class="space-y-5 text-slate-300 text-lg leading-8 reveal">
+            <p>
+              I'm a Computer Science Engineering student at SRM Institute of
+              Science and Technology, expecting to graduate in 2028. I spend
+              most of my time building — full-stack products for real people,
+              and agentic AI systems that go beyond a single prompt-response
+              loop.
+            </p>
+            <p>
+              My stack spans the frontend (React, Vite, TypeScript, Tailwind),
+              the backend (FastAPI, Node.js/Express), and the GenAI layer
+              (LangGraph, LangChain, ChromaDB, FAISS, OpenAI, Anthropic,
+              Gemini). I practice DSA daily in C++, and I'm currently deepening
+              my PyTorch and cloud-deployment fundamentals.
+            </p>
+            <p>
+              I've built research-driven ML systems for hackathons — including
+              a Physics-Informed Graph Attention Network for polymer property
+              prediction at AI Se Hack 2026 (IIT Madras) — and I'm actively
+              looking for AI/ML internship opportunities.
+            </p>
+          </div>
+
+          <div class="reveal" style="transition-delay:100ms">
+            <p class="font-mono text-xs text-muted mb-4 tracking-widest uppercase">Toolbox</p>
+            <div class="flex flex-wrap gap-2.5">
+              <span class="tag">React / Vite / TS</span>
+              <span class="tag">Tailwind CSS</span>
+              <span class="tag">FastAPI</span>
+              <span class="tag">Node.js / Express</span>
+              <span class="tag">LangGraph / LangChain</span>
+              <span class="tag">ChromaDB / FAISS</span>
+              <span class="tag">PostgreSQL / SQLite</span>
+              <span class="tag">OpenAI / Anthropic / Gemini</span>
+              <span class="tag">C++ &amp; DSA</span>
+              <span class="tag tag-muted">PyTorch — learning</span>
+              <span class="tag tag-muted">Cloud deploy — learning</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="py-28 px-6">
+      <div class="max-w-6xl mx-auto">
+        <p class="eyebrow reveal">02 · Build log</p>
+        <h2 class="font-display text-3xl md:text-4xl font-semibold text-slate-50 mb-14 reveal">
+          Things I've shipped
+        </h2>
+
+        <div class="grid sm:grid-cols-1 md:grid-cols-2 gap-6">
+          <!-- SkySathi -->
+          <article class="project-card project-card-flagship reveal">
+            <div class="project-visual" data-tone="sky">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-10 h-10" aria-hidden="true">
+                <path d="M22 2 11 13"/>
+                <path d="M22 2 15 22l-4-9-9-4 20-7Z"/>
+              </svg>
+            </div>
+            <div class="p-6">
+              <div class="flex items-center gap-2 mb-3">
+                <span class="tag tag-amber">Flagship</span>
+                <span class="tag tag-muted">In progress</span>
+              </div>
+              <h3 class="font-display text-xl font-semibold text-slate-50 mb-2">SkySathi</h3>
+              <p class="text-slate-400 mb-4 leading-7">
+                An AI-powered flight-anxiety companion for anxious flyers —
+                real flight &amp; weather data, a GPT-4o-mini copilot, guided
+                breathing, and a "living sky" glassmorphic design that reacts
+                to time and weather.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-5">
+                <span class="tag-sm">React</span>
+                <span class="tag-sm">FastAPI</span>
+                <span class="tag-sm">OpenAI</span>
+                <span class="tag-sm">Three.js</span>
+              </div>
+              <a href="https://github.com/AKARSH24012006" target="_blank" rel="noopener noreferrer" class="project-link">
+                View on GitHub
+                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- YUVA AI -->
+          <article class="project-card reveal" style="transition-delay:80ms">
+            <div class="project-visual" data-tone="mint">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-10 h-10" aria-hidden="true">
+                <path d="M22 10 12 5 2 10l10 5 10-5Z"/>
+                <path d="M6 12v5c0 1.66 2.69 3 6 3s6-1.34 6-3v-5"/>
+              </svg>
+            </div>
+            <div class="p-6">
+              <h3 class="font-display text-xl font-semibold text-slate-50 mb-2">YUVA AI</h3>
+              <p class="text-slate-400 mb-4 leading-7">
+                A career-guidance platform driven by a multi-agent pipeline
+                and a trained career-affinity classifier, helping students map
+                their next step.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-5">
+                <span class="tag-sm">React 18</span>
+                <span class="tag-sm">LangGraph</span>
+                <span class="tag-sm">PostgreSQL</span>
+                <span class="tag-sm">Redis</span>
+                <span class="tag-sm">ChromaDB</span>
+              </div>
+              <a href="https://github.com/AKARSH24012006" target="_blank" rel="noopener noreferrer" class="project-link">
+                View on GitHub
+                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Ghar Khata -->
+          <article class="project-card reveal" style="transition-delay:160ms">
+            <div class="project-visual" data-tone="amber">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-10 h-10" aria-hidden="true">
+                <rect x="2" y="7" width="20" height="14" rx="2"/>
+                <path d="M16 3H8a2 2 0 0 0-2 2v2h12V5a2 2 0 0 0-2-2Z"/>
+                <path d="M2 11h20"/>
+              </svg>
+            </div>
+            <div class="p-6">
+              <h3 class="font-display text-xl font-semibold text-slate-50 mb-2">Ghar Khata</h3>
+              <p class="text-slate-400 mb-4 leading-7">
+                A personal finance web app built for my dad — a digital
+                passbook with an AI layer that turns raw transactions into
+                plain-language insights.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-5">
+                <span class="tag-sm">React / Vite / TS</span>
+                <span class="tag-sm">Node.js / Express</span>
+                <span class="tag-sm">Prisma</span>
+                <span class="tag-sm">OpenAI</span>
+              </div>
+              <a href="https://github.com/AKARSH24012006" target="_blank" rel="noopener noreferrer" class="project-link">
+                View on GitHub
+                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Writing Authenticity Tracker -->
+          <article class="project-card reveal" style="transition-delay:240ms">
+            <div class="project-visual" data-tone="violet">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-10 h-10" aria-hidden="true">
+                <path d="M12 20h9"/>
+                <path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/>
+              </svg>
+            </div>
+            <div class="p-6">
+              <h3 class="font-display text-xl font-semibold text-slate-50 mb-2">Writing Authenticity Tracker</h3>
+              <p class="text-slate-400 mb-4 leading-7">
+                Scores writing for authenticity using a heuristic engine, a
+                scikit-learn classifier, and a GPT-4o-mini agentic review layer
+                on top.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-5">
+                <span class="tag-sm">React</span>
+                <span class="tag-sm">FastAPI</span>
+                <span class="tag-sm">scikit-learn</span>
+                <span class="tag-sm">OpenAI</span>
+              </div>
+              <a href="https://github.com/AKARSH24012006" target="_blank" rel="noopener noreferrer" class="project-link">
+                View on GitHub
+                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="py-28 px-6 bg-inkraise border-t border-inkline">
+      <div class="max-w-2xl mx-auto text-center">
+        <p class="eyebrow justify-center reveal">03 · Contact</p>
+        <h2 class="font-display text-3xl md:text-4xl font-semibold text-slate-50 mb-4 reveal">
+          Let's build something
+        </h2>
+        <p class="text-slate-400 mb-12 reveal">
+          Open to AI/ML internships and collaborations. Send a message or
+          find me on GitHub.
+        </p>
+
+        <form id="contactForm" class="space-y-5 text-left reveal" novalidate>
+          <div>
+            <label for="name" class="field-label">Name</label>
+            <input id="name" name="name" type="text" required placeholder="Your name" class="field-input" />
+            <p class="field-error" data-for="name">Please enter your name.</p>
+          </div>
+
+          <div>
+            <label for="email" class="field-label">Email</label>
+            <input id="email" name="email" type="email" required placeholder="you@example.com" class="field-input" />
+            <p class="field-error" data-for="email">Please enter a valid email.</p>
+          </div>
+
+          <div>
+            <label for="message" class="field-label">Message</label>
+            <textarea id="message" name="message" rows="5" required placeholder="What are you building?" class="field-input"></textarea>
+            <p class="field-error" data-for="message">Please add a short message.</p>
+          </div>
+
+          <button type="submit" class="btn-primary w-full justify-center">
+            Send Message
+          </button>
+
+          <p id="formSuccess" class="hidden text-mint font-medium text-sm text-center pt-1">
+            Thanks — your message is ready. (Wire this form up to an email
+            address or form service to actually receive it.)
+          </p>
+        </form>
+
+        <div class="flex justify-center gap-5 mt-14 reveal">
+          <a href="https://github.com/AKARSH24012006" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1-.02-1.96-3.2.7-3.88-1.54-3.88-1.54-.52-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.8 1.18 1.83 1.18 3.09 0 4.43-2.69 5.4-5.25 5.69.41.36.78 1.08.78 2.17 0 1.57-.01 2.83-.01 3.22 0 .3.2.66.79.55A10.51 10.51 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="px-6 py-8 border-t border-inkline">
+      <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-muted">
+        <p class="font-mono">dennis.dev — built with HTML, Tailwind &amp; a bit of agentic help</p>
+        <p>&copy; <span id="year"></span> Dennis. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
